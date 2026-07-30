@@ -46,7 +46,9 @@ The consequence is important: **if you change or reset your phone, or uninstall 
 
 ## Clipboard
 
-Scanly can copy the contents of a scanned or generated code to your clipboard, either automatically if you enable that setting, or when you tap Copy. The App **writes** to the clipboard only — it never reads your clipboard.
+Scanly can copy the contents of a scanned or generated code to your clipboard, either automatically if you enable that setting, or when you tap Copy.
+
+The App also **reads** your clipboard in one specific place: when you open the Create tab, it checks once whether your clipboard contains text, so it can offer you a shortcut to turn that text into a code. On Android 12 and later your system may show a brief "pasted from clipboard" notice when this happens. The clipboard text is used only to fill in that shortcut on your device — it is not stored by the App, not sent to us, and not shared with anyone. If you do not tap the shortcut, nothing is done with it.
 
 ## Wi-Fi Codes
 
@@ -58,7 +60,9 @@ We do not store, log, or transmit Wi-Fi credentials, and the App does not read i
 
 The App asks for location access in exactly one situation: when you tap **"Current location"** while generating a code, so your coordinates can be placed **inside the code you are creating**.
 
-Your coordinates are used only to build that code. They are **not** stored by the App, **not** sent to us, and **not** shared with third parties. If you never use that feature, the App never requests your location. You can decline the permission and continue using everything else.
+Your coordinates are used only to build that code. They are **not** sent to us and **not** shared with third parties.
+
+They are, however, part of the code you just created — and codes you create are saved to your local history by default, which means the history entry contains those coordinates. That entry lives only on your device, and you can turn history off or delete the entry at any time (see "Scan History and Your Content" above). If you never use the "Current location" feature, the App never requests your location; you can also decline the permission and continue using everything else.
 
 ## Link Preview
 
