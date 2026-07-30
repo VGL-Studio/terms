@@ -12,7 +12,11 @@ https://vgl-studio.github.io/terms/diy-wallpaper/privacy
 https://vgl-studio.github.io/terms/trending-clicker/privacy
 https://vgl-studio.github.io/terms/boomtap-2player/privacy
 https://vgl-studio.github.io/terms/hand-control/privacy
+https://vgl-studio.github.io/terms/com.vgl.qrcode.scanner/privacy
 ```
+
+**No trailing slash.** This site serves `/<slug>/privacy`; adding a `/` at the end returns 404.
+Paste the URLs exactly as written above.
 
 ## All Policy Links
 
@@ -23,6 +27,7 @@ https://vgl-studio.github.io/terms/hand-control/privacy
 | Trending Clicker | https://vgl-studio.github.io/terms/trending-clicker/privacy | — |
 | BoomTap: 2Player | https://vgl-studio.github.io/terms/boomtap-2player/privacy | — |
 | Hand Control | https://vgl-studio.github.io/terms/hand-control/privacy | https://vgl-studio.github.io/terms/hand-control/terms |
+| Scanly: QR Code Reader | https://vgl-studio.github.io/terms/com.vgl.qrcode.scanner/privacy | https://vgl-studio.github.io/terms/com.vgl.qrcode.scanner/terms |
 
 ## Adding a New App
 
@@ -31,11 +36,21 @@ https://vgl-studio.github.io/terms/hand-control/privacy
    ```yaml
    ---
    layout: default
-   title: Privacy Policy - My App
+   title: "Privacy Policy - My App"
    permalink: /my-app/privacy
    ---
    ```
-3. Add the links to `index.md` and to this README.
-4. Commit and push to `main`; GitHub Pages rebuilds automatically.
+   Quote the `title` if it contains a colon (e.g. `"Privacy Policy - Scanly: QR Code Reader"`) —
+   an unquoted colon breaks YAML parsing and the Pages build fails silently. Check a failed build
+   with `gh api repos/VGL-Studio/terms/pages/builds/latest --jq '.status, .error.message'`.
+3. Do **not** put a trailing slash in `permalink`. This site serves `/<slug>/privacy`; the
+   trailing-slash form returns 404.
+4. Add the links to `index.md` and to this README.
+5. Commit and push to `main`; GitHub Pages rebuilds automatically. Verify the page returns 200
+   before pasting the URL into any store console.
 
 The public URL always follows the pattern: `https://vgl-studio.github.io/terms/<slug>/<privacy|terms>`
+
+**Note on slugs:** most apps use a kebab-case brand slug. Scanly deliberately uses its package name
+(`com.vgl.qrcode.scanner`) so the policy URL maps one-to-one with the app on Google Play. Both styles
+work; follow whichever an app already uses.

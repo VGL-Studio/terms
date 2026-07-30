@@ -28,3 +28,8 @@ permalink: /
 
 - [Privacy Policy](/terms/hand-control/privacy)
 - [Terms of Service](/terms/hand-control/terms)
+
+## Scanly: QR Code Reader
+
+- [Privacy Policy](/terms/com.vgl.qrcode.scanner/privacy)
+- [Terms & Conditions](/terms/com.vgl.qrcode.scanner/terms)
