@@ -33,3 +33,8 @@ permalink: /
 
 - [Privacy Policy](/terms/com.vgl.qrcode.scanner/privacy)
 - [Terms & Conditions](/terms/com.vgl.qrcode.scanner/terms)
+
+## Dog Translator
+
+- [Privacy Policy](/terms/dog-translator/privacy)
+- [Terms & Conditions](/terms/dog-translator/terms)
