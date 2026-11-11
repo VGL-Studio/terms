@@ -14,6 +14,7 @@ https://vgl-studio.github.io/terms/boomtap-2player/privacy
 https://vgl-studio.github.io/terms/hand-control/privacy
 https://vgl-studio.github.io/terms/com.vgl.qrcode.scanner/privacy
 https://vgl-studio.github.io/terms/dog-translator/privacy
+https://vgl-studio.github.io/terms/photune/privacy
 ```
 
 **No trailing slash.** This site serves `/<slug>/privacy`; adding a `/` at the end returns 404.
@@ -30,6 +31,7 @@ Paste the URLs exactly as written above.
 | Hand Control | https://vgl-studio.github.io/terms/hand-control/privacy | https://vgl-studio.github.io/terms/hand-control/terms |
 | Scanly: QR Code Reader | https://vgl-studio.github.io/terms/com.vgl.qrcode.scanner/privacy | https://vgl-studio.github.io/terms/com.vgl.qrcode.scanner/terms |
 | Dog Translator | https://vgl-studio.github.io/terms/dog-translator/privacy | https://vgl-studio.github.io/terms/dog-translator/terms |
+| Photune | https://vgl-studio.github.io/terms/photune/privacy | https://vgl-studio.github.io/terms/photune/terms |
 
 ## Adding a New App
 

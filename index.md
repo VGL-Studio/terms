@@ -38,3 +38,8 @@ permalink: /
 
 - [Privacy Policy](/terms/dog-translator/privacy)
 - [Terms & Conditions](/terms/dog-translator/terms)
+
+## Photune
+
+- [Privacy Policy](/terms/photune/privacy)
+- [Terms & Conditions](/terms/photune/terms)
