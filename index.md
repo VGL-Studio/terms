@@ -43,3 +43,8 @@ permalink: /
 
 - [Privacy Policy](/terms/photune/privacy)
 - [Terms & Conditions](/terms/photune/terms)
+
+## Pocawall
+
+- [Privacy Policy](/terms/pocawall/privacy)
+- [Terms & Conditions](/terms/pocawall/terms)
