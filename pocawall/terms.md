@@ -6,9 +6,7 @@ permalink: /pocawall/terms
 
 # Terms & Conditions
 
-**Last updated: November 20, 2026**
-
-> **TODO (product owner):** Draft, not published. Confirm or correct each TODO line, replace it with the proposed text (or delete it), and remove this line before the page goes live.
+**Last updated: November 30, 2026**
 
 These Terms & Conditions ("Terms") apply to the Pocawall mobile application ("App") created by VGL Studio ("we", "our", or "us") as a free service supported by advertising, intended for use "AS IS".
 
@@ -42,7 +40,7 @@ You may use App Content inside designs you make with the App, for your personal,
 
 ## Your Content
 
-You retain all rights to the photos, text, and designs you create or use with the App ("User Content"). Your User Content is stored on your device; we do not receive or store it.
+You retain all rights to the photos, text, and designs you create or use with the App ("User Content"). Your User Content stays on your device; we do not receive or store it. The App keeps your design in progress only while you work on it in the editor; to keep a design, save it to your gallery.
 
 You are solely responsible for your User Content and for having the right to use it. This includes photos of artists or celebrities, official photos, photocards, album art, and artwork made by others, which are usually owned by someone else. Using them in a design for your own phone does not give you any right to them, and sharing such a design may require the owner's permission.
 
@@ -52,11 +50,11 @@ You decide whether to share a design. If you share it, for example on a social n
 
 ## Premium Items and Rewarded Ads
 
-> **TODO (product owner):** Premium items are not in the code yet (planned for the fourth build stage, proposal section 5 and open question 8). Proposed text: "Some templates, frames, and sticker packs are marked as premium. You can unlock a premium item by choosing to watch a rewarded ad; the ad plays only after you confirm. Unlocked items are remembered on your device, have no monetary value, cannot be transferred, and may be lost if you uninstall the App or clear its data. Saving, exporting, and setting a wallpaper never require watching an ad."
+Some templates and sticker packs are marked as premium. You can unlock a premium item by choosing to watch a rewarded ad; the ad plays only after you confirm, and you can say no. Unlocked items are remembered on your device, have no monetary value, cannot be transferred, and may be lost if you uninstall the App or clear its data. Saving, sharing, or setting as your wallpaper a design you have made in the editor never requires watching an ad.
 
 ## Advertising
 
-The App is free and supported by ads, shown through Google AdMob and its mediation partners and through AppLovin MAX. Our [Privacy Policy](/terms/pocawall/privacy) explains how ads use data and how you can change your consent choices.
+The App is free and supported by ads, shown through Google AdMob and its mediation partners, and possibly through AppLovin MAX. Our [Privacy Policy](/terms/pocawall/privacy) explains how ads use data and how you can change your consent choices.
 
 ## Acceptable Use
 
@@ -87,7 +85,7 @@ Designing and saving wallpapers takes processing power, battery, and free storag
 
 ## Disclaimer of Warranties
 
-The App is provided "as is" and "as available" without warranties of any kind, either express or implied. We do not warrant that the App will be uninterrupted, error-free, or free of harmful components. Designs are stored only on your device, and we are not responsible for any loss of designs or photos, for example if you uninstall the App, clear its data, or lose your device.
+The App is provided "as is" and "as available" without warranties of any kind, either express or implied. We do not warrant that the App will be uninterrupted, error-free, or free of harmful components. Your designs and photos are stored only on your device, and we are not responsible for any loss of designs or photos, for example if you leave the editor without saving, uninstall the App, clear its data, or lose your device.
 
 ## Limitation of Liability
 
