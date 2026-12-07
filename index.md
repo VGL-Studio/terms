@@ -48,3 +48,8 @@ permalink: /
 
 - [Privacy Policy](/terms/pocawall/privacy)
 - [Terms & Conditions](/terms/pocawall/terms)
+
+## DIY Wallpaper: Dyniamic Themes
+
+- [Privacy Policy](/terms/diy-wallpaper-maker/privacy)
+- [Terms & Conditions](/terms/diy-wallpaper-maker/terms)
