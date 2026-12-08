@@ -15,6 +15,8 @@ https://vgl-studio.github.io/terms/hand-control/privacy
 https://vgl-studio.github.io/terms/com.vgl.qrcode.scanner/privacy
 https://vgl-studio.github.io/terms/dog-translator/privacy
 https://vgl-studio.github.io/terms/photune/privacy
+https://vgl-studio.github.io/terms/pocawall/privacy
+https://vgl-studio.github.io/terms/diy-wallpaper-maker/privacy
 ```
 
 **No trailing slash.** This site serves `/<slug>/privacy`; adding a `/` at the end returns 404.
@@ -32,6 +34,8 @@ Paste the URLs exactly as written above.
 | Scanly: QR Code Reader | https://vgl-studio.github.io/terms/com.vgl.qrcode.scanner/privacy | https://vgl-studio.github.io/terms/com.vgl.qrcode.scanner/terms |
 | Dog Translator | https://vgl-studio.github.io/terms/dog-translator/privacy | https://vgl-studio.github.io/terms/dog-translator/terms |
 | Photune | https://vgl-studio.github.io/terms/photune/privacy | https://vgl-studio.github.io/terms/photune/terms |
+| Pocawall (in-app links of app version 1.1.0) | https://vgl-studio.github.io/terms/pocawall/privacy | https://vgl-studio.github.io/terms/pocawall/terms |
+| DIY Wallpaper Maker (Play listing name of Pocawall) | https://vgl-studio.github.io/terms/diy-wallpaper-maker/privacy | https://vgl-studio.github.io/terms/diy-wallpaper-maker/terms |
 
 ## Adding a New App
 
