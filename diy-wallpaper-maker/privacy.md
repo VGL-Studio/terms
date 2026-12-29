@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Privacy Policy - DIY Wallpaper: Dyniamic Themes"
+title: "Privacy Policy - DIY Wallpaper: Dynamic Themes"
 permalink: /diy-wallpaper-maker/privacy
 ---
 
 # Privacy Policy
 
-**Last updated: December 7, 2026**
+**Last updated: December 29, 2026**
 
-VGL Studio ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use the DIY Wallpaper: Dyniamic Themes mobile application for Android ("App"), which lets you design your own lock screen and home screen wallpapers. This App is provided as a free service and is supported by advertising.
+VGL Studio ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use the DIY Wallpaper: Dynamic Themes mobile application for Android ("App"), which lets you design your own lock screen and home screen wallpapers. This App is provided as a free service and is supported by advertising.
 
 ## Your Photos and Designs
 
-DIY Wallpaper: Dyniamic Themes is built so that your photos and designs stay on your device.
+DIY Wallpaper: Dynamic Themes is built so that your photos and designs stay on your device.
 
 - **No account.** The App has no sign-up or sign-in. We do not ask for your name, email address, or phone number.
 - **Nothing is uploaded to us.** We do not run a server that receives your content, and the App does not upload your photos or designs to us or to any third party. We cannot see them.
 - **Choosing photos.** You add photos through Android's system photo picker. The App does not ask for permission to read your photo library and only receives the photos you pick.
 - **Taking photos.** If you tap Camera, the App opens your device's camera app. The App does not ask for camera permission. The photo you take is handed to the App only for your design; the App does not add it to your gallery.
 - **Your design in progress.** While you work in the editor, the App keeps a copy of the photos you add and of your design in progress in its private storage on your device, so your work is not lost if Android closes the App in the background. When you leave the editor, this copy is deleted; if you close the App yourself while editing, it is deleted the next time you open the App.
-- **Using your designs.** When you set a design as your wallpaper, the App applies it through Android's wallpaper service on your device. When you save a design, it is saved as an image in the "DIY Wallpaper Dyniamic Themes" album of your device's gallery; it belongs to you and stays there until you delete it, even if you uninstall the App. When you tap Share, the App opens the Android share sheet; the image goes only to the app or contact **you** choose, and what happens next is governed by that app's own policy.
+- **Using your designs.** When you set a design as your wallpaper, the App applies it through Android's wallpaper service on your device. When you save a design, it is saved as an image in the "DIY Wallpaper Dynamic Themes" album of your device's gallery; it belongs to you and stays there until you delete it, even if you uninstall the App. When you tap Share, the App opens the Android share sheet; the image goes only to the app or contact **you** choose, and what happens next is governed by that app's own policy.
 
 ## Content Downloaded by the App
 
@@ -75,7 +75,7 @@ We do not collect your name, email address, phone number, or precise location. W
 
 The App shows ads through **Google AdMob**. AdMob uses mediation, which means an ad may be provided by one of these ad networks: **AppLovin, Meta Audience Network, DT Exchange (Digital Turbine), InMobi, ironSource (Unity), Mintegral, Moloco, Pangle, and Unity Ads**. The App can also load ads through **AppLovin MAX**, AppLovin's mediation platform, which may in turn request ads from Google. Ads may appear as banners, as native ads within screens, as full-screen ads (interstitial and app open ads), and as rewarded ads.
 
-A rewarded ad is shown only when you choose to watch it: the App first asks you in a dialog, and you can say no. In DIY Wallpaper: Dyniamic Themes, rewarded ads are used only to unlock optional premium templates and sticker packs. Saving, sharing, or setting as your wallpaper a design you have made in the editor never requires watching an ad.
+A rewarded ad is shown only when you choose to watch it: the App first asks you in a dialog, and you can say no. In DIY Wallpaper: Dynamic Themes, rewarded ads are used only to unlock optional premium templates and sticker packs. Saving, sharing, or setting as your wallpaper a design you have made in the editor never requires watching an ad.
 
 These services may use your advertising ID, IP address, device information, an approximate location derived from your IP address, and information about the ads you see and interact with, to deliver ads, measure them, prevent fraud, and, where you allow it, show ads based on your interests. Each network operates under its own privacy policy (see "Third-Party Services").
 

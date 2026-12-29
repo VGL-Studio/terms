@@ -1,20 +1,20 @@
 ---
 layout: default
-title: "Terms & Conditions - DIY Wallpaper: Dyniamic Themes"
+title: "Terms & Conditions - DIY Wallpaper: Dynamic Themes"
 permalink: /diy-wallpaper-maker/terms
 ---
 
 # Terms & Conditions
 
-**Last updated: December 7, 2026**
+**Last updated: December 29, 2026**
 
-These Terms & Conditions ("Terms") apply to the DIY Wallpaper: Dyniamic Themes mobile application ("App") created by VGL Studio ("we", "our", or "us") as a free service supported by advertising, intended for use "AS IS".
+These Terms & Conditions ("Terms") apply to the DIY Wallpaper: Dynamic Themes mobile application ("App") created by VGL Studio ("we", "our", or "us") as a free service supported by advertising, intended for use "AS IS".
 
 By downloading or using the App, you automatically agree to these Terms. Please read them carefully before using the App.
 
 ## What the App Does
 
-DIY Wallpaper: Dyniamic Themes is a do-it-yourself tool for designing your own lock screen and home screen wallpapers from templates, frames, stickers, text, and your own photos. You do not need an account. Your photos and designs stay on your device.
+DIY Wallpaper: Dynamic Themes is a do-it-yourself tool for designing your own lock screen and home screen wallpapers from templates, frames, stickers, text, and your own photos. You do not need an account. Your photos and designs stay on your device.
 
 ## Who Can Use the App
 
@@ -22,7 +22,7 @@ The App is intended for users aged 13 and older and is not directed to children 
 
 ## Unofficial Fan-Made Tool
 
-DIY Wallpaper: Dyniamic Themes is an **unofficial, fan-made tool**. It is not affiliated with, endorsed by, or sponsored by any artist, group, entertainment agency, label, studio, or other rights holder.
+DIY Wallpaper: Dynamic Themes is an **unofficial, fan-made tool**. It is not affiliated with, endorsed by, or sponsored by any artist, group, entertainment agency, label, studio, or other rights holder.
 
 The App does not provide images of idols, celebrities, or anime characters. Any such image in your designs is added by you. Names, logos, and trademarks of third parties belong to their respective owners.
 
