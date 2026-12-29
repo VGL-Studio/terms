@@ -89,7 +89,7 @@ You can also reset or delete your advertising ID, or opt out of personalized ads
 
 - **Google Analytics for Firebase** records the usage events described above and may collect your advertising ID. In regions where consent is required, it reads the choices you make in the consent form.
 - **Firebase Crashlytics** collects crash reports and the related diagnostics.
-- **Firebase Remote Config** lets us change settings and turn features or ad placements on or off without an app update.
+- **Firebase Remote Config** lets us change settings, turn features or ad placements on or off, and choose which wallpapers appear first in your country, without an app update. It works out your country from your IP address or from Google Analytics for Firebase.
 - **AppsFlyer** measures where installs come from and the revenue that ads bring. It receives your advertising ID, information about how the App was installed, device and app information, your IP address, and events about the ads shown in the App. We do not send AppsFlyer your name, email address, any text you type, or a user ID. It reads the choices you make in the consent form.
 
 ## Third-Party Services
