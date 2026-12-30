@@ -35,7 +35,7 @@ Paste the URLs exactly as written above.
 | Dog Translator | https://vgl-studio.github.io/terms/dog-translator/privacy | https://vgl-studio.github.io/terms/dog-translator/terms |
 | Photune | https://vgl-studio.github.io/terms/photune/privacy | https://vgl-studio.github.io/terms/photune/terms |
 | Pocawall (in-app links of app version 1.1.0) | https://vgl-studio.github.io/terms/pocawall/privacy | https://vgl-studio.github.io/terms/pocawall/terms |
-| DIY Wallpaper Maker (Play listing name of Pocawall) | https://vgl-studio.github.io/terms/diy-wallpaper-maker/privacy | https://vgl-studio.github.io/terms/diy-wallpaper-maker/terms |
+| DIY Wallpaper: Dynamic Themes (Pocawall from app version 1.1.1) | https://vgl-studio.github.io/terms/diy-wallpaper-maker/privacy | https://vgl-studio.github.io/terms/diy-wallpaper-maker/terms |
 
 ## Adding a New App
 
